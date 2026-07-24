@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Freeze Shopping List</title>
+
+<link rel="stylesheet" href="shopping.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<div class="overlay">
+
+<div class="card">
+
+<h1>🛒 Freeze Shopping List</h1>
+
+<div class="top">
+
+<input type="text" id="item" placeholder="Enter Shopping Item">
+
+<select id="category">
+<option>Vegetables</option>
+<option>Fruits</option>
+<option>Dairy</option>
+<option>Frozen</option>
+<option>Snacks</option>
+<option>Others</option>
+</select>
+
+<button onclick="addItem()">Add</button>
+
+</div>
+
+<input type="text" id="search" placeholder="Search Item..." onkeyup="searchItem()">
+
+<ul id="list"></ul>
+
+</div>
+
+</div>
+
+<script src="shopping.js"></script>
+
+</body>
+</html>
